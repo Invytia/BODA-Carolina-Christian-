@@ -106,7 +106,7 @@
 
         /* ===== PANTALLA DEL SOBRE Y TARJETA ===== */
         #envelope-screen {
-            position: fixed; inset: 0; width: 100%; height: 100vh;
+            position: fixed; inset: 0; width: 100%; height: 100vh; height: 100dvh;
             background-image: url('assets/1.jpg'); background-size: cover; background-position: center;
             z-index: 9999;
             display: flex; flex-direction: column; align-items: center; justify-content: center;
@@ -203,7 +203,7 @@
 
         /* HERO */
         .hero {
-            position: relative; min-height: 100vh; width: 100%; overflow: hidden;
+            position: relative; min-height: 100vh; min-height: 100svh; width: 100%; overflow: hidden;
             display: flex; align-items: center; justify-content: center; text-align: center;
             padding: 60px 20px; color: var(--white);
         }
@@ -213,7 +213,7 @@
         .hero::after { content: ''; position: absolute; inset: 18px; z-index: 1; border: 1px solid rgba(233,211,163,0.55); box-shadow: inset 0 0 30px rgba(233,211,163,0.12); pointer-events: none; }
         .hero-inner { position: relative; z-index: 2; }
         .hero-pre { font-family: var(--font-hero); font-style: italic; font-size: 1.7rem; letter-spacing: 6px; text-transform: uppercase; margin-bottom: 20px; color: var(--gold-light); text-shadow: 0 2px 12px rgba(0,0,0,0.5); }
-        .hero-title { font-family: var(--font-hero); font-weight: 300; font-size: clamp(3.4rem, 12vw, 7.5rem); line-height: 1.05; letter-spacing: 7px; text-transform: uppercase; }
+        .hero-title { font-family: var(--font-hero); font-weight: 300; font-size: clamp(2.2rem, 9.5vw, 7.5rem); line-height: 1.05; letter-spacing: clamp(2px, 1.2vw, 7px); text-transform: uppercase; }
         .hero-title .amp { display: block; font-family: var(--font-script); font-size: clamp(3.2rem, 10vw, 6rem); text-transform: none; letter-spacing: 0; margin: 10px 0; }
         .hero-sub { font-family: var(--font-hero); font-size: 1.7rem; letter-spacing: 6px; margin-top: 34px; text-transform: uppercase; color: var(--cream-white); text-shadow: 0 2px 12px rgba(0,0,0,0.5); }
         .hero-date { font-family: var(--font-hero); font-size: 2.5rem; letter-spacing: 7px; margin-top: 10px; color: var(--gold-light); text-shadow: 0 2px 14px rgba(0,0,0,0.5); }
@@ -329,7 +329,7 @@
         }
         .bank-card .label { font-family: var(--font-title); font-size: 0.9rem; letter-spacing: 3px; text-transform: uppercase; color: var(--sand); margin-top: 12px; }
         .bank-card .value { font-size: 1.25rem; margin-top: 3px; }
-        .bank-card .number { font-size: 1.4rem; letter-spacing: 2px; margin-top: 3px; word-break: break-all; }
+        .bank-card .number { font-size: clamp(1rem, 4.7vw, 1.45rem); letter-spacing: 1px; margin-top: 3px; white-space: nowrap; color: #FFFFFF; font-weight: 500; text-shadow: 0 0 10px rgba(233,211,163,0.45); }
         .copy-btn { margin-top: 18px; padding: 13px 24px; font-size: 0.95rem; background-image: none; background-color: var(--cream-white); color: var(--night-blue); }
 
         .paper-panel { width: 100%; padding: 40px 25px; margin-top: 20px; background-color: #FFFEFA; background-image: var(--grain), var(--fiber); border: 1px solid rgba(185,154,107,0.5); border-radius: 3px; box-shadow: 0 15px 35px rgba(42,59,80,0.12), inset 0 0 0 6px #FFFEFA, inset 0 0 0 7px rgba(185,154,107,0.4); }
@@ -343,10 +343,38 @@
             .invitation-container { grid-template-columns: 1fr; }
             .column:not(:last-child) { border-right: none; border-bottom: 1px dashed rgba(185,154,107,0.5); }
         }
-        @media (max-width: 480px) {
-            .envelope-wrapper { width: 300px; scale: .94; }
-            .verse-card .verse { font-size: 1.6rem; }
-            .cd-box { min-width: 68px; }
+        @media (max-width: 600px) {
+            html { font-size: 106.25%; }
+            .triptych-wrap { padding: 12px 6px; }
+            .column { padding: 40px 14px; }
+            .column::after { inset: 6px; }
+            .paper-box { padding: 30px 16px; }
+            .paper-panel { padding: 32px 18px; }
+            .dark-block { padding: 42px 18px; }
+            .bank-card { padding: 22px 14px; }
+            .map-container { padding: 6px; }
+            .map-container iframe { height: 250px; }
+            .inline-photo { max-width: 100%; padding: 9px; }
+            .itinerary-list { font-size: 1.1rem; }
+            .itinerary-list span { width: 80px; font-size: 1rem; }
+            .itinerary-list i { width: 28px; margin-right: 6px; }
+            .section-title { font-size: clamp(1.9rem, 8vw, 2.8rem); }
+            .venue-name { font-size: clamp(2.6rem, 11vw, 3.6rem); }
+            .gift-title { font-size: clamp(2.6rem, 11vw, 3.9rem); }
+            .save-date-date { font-size: clamp(1.9rem, 8.5vw, 3.2rem); }
+            .hero-pre { font-size: 1.3rem; letter-spacing: 4px; }
+            .hero-sub { font-size: 1.3rem; letter-spacing: 4px; }
+            .hero-date { font-size: clamp(1.6rem, 7vw, 2.5rem); letter-spacing: clamp(2px, 1.5vw, 7px); }
+            .verse-card { padding: 46px 22px 36px; }
+            .verse-card .verse { font-size: 1.55rem; }
+            .cd-box { min-width: 70px; }
+            .cd-box b { font-size: 2.1rem; }
+            #countdown-timer { gap: 10px; }
+            .btn { padding: 15px 22px; font-size: 0.95rem; letter-spacing: 1px; }
+            #audio-btn { bottom: 16px; right: 16px; width: 50px; height: 50px; }
+        }
+        @media (max-width: 380px) {
+            .envelope-wrapper { scale: .85; }
         }
         @media (prefers-reduced-motion: reduce) {
             *, *::before, *::after { animation-duration: 0.01ms !important; animation-iteration-count: 1 !important; transition-duration: 0.01ms !important; }
