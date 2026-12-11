@@ -301,8 +301,9 @@
         .map-container { width: 100%; padding: 10px; margin: 20px 0; background-color: #FFFEFA; background-image: var(--grain); border: 1px solid rgba(185,154,107,0.5); border-radius: 3px; box-shadow: 0 15px 30px rgba(42,59,80,0.18); }
         .map-container iframe { display: block; }
 
-        .itinerary-list { text-align: left; width: 100%; max-width: 340px; margin: 20px auto; font-family: var(--font-title); font-size: 1.2rem; line-height: 2.1; }
-        .itinerary-list div { border-bottom: 1px solid rgba(185,154,107,0.35); padding-bottom: 8px; margin-bottom: 12px; display: flex; align-items: center; opacity: 0; transform: translateX(-30px); transition: opacity 0.9s ease, transform 0.9s cubic-bezier(0.2,0.8,0.2,1); }
+        /* Itinerario: horas y eventos en azul */
+        .itinerary-list { text-align: left; width: 100%; max-width: 340px; margin: 20px auto; font-family: var(--font-title); font-size: 1.2rem; line-height: 2.1; color: var(--deep-blue); }
+        .itinerary-list div { color: var(--deep-blue); border-bottom: 1px solid rgba(185,154,107,0.35); padding-bottom: 8px; margin-bottom: 12px; display: flex; align-items: center; opacity: 0; transform: translateX(-30px); transition: opacity 0.9s ease, transform 0.9s cubic-bezier(0.2,0.8,0.2,1); }
         .itinerary-list.visible div { opacity: 1; transform: none; }
         .itinerary-list.visible div:nth-child(2) { transition-delay: .15s; } .itinerary-list.visible div:nth-child(3) { transition-delay: .3s; }
         .itinerary-list.visible div:nth-child(4) { transition-delay: .45s; } .itinerary-list.visible div:nth-child(5) { transition-delay: .6s; } .itinerary-list.visible div:nth-child(6) { transition-delay: .75s; }
@@ -317,6 +318,8 @@
         .palette.visible .swatch:nth-child(2) { transition-delay: .1s; } .palette.visible .swatch:nth-child(3) { transition-delay: .2s; } .palette.visible .swatch:nth-child(4) { transition-delay: .3s; }
         .palette.visible .swatch:nth-child(5) { transition-delay: .4s; } .palette.visible .swatch:nth-child(6) { transition-delay: .5s; } .palette.visible .swatch:nth-child(7) { transition-delay: .6s; }
         .reserved-note { font-size: 1.1rem; line-height: 1.7; font-style: italic; margin-top: 10px; }
+        .comfort-note { margin-top: 26px; padding-top: 22px; border-top: 1px solid rgba(233,211,163,0.45); }
+        .comfort-note i { color: var(--gold-light); font-size: 1.3rem; margin-bottom: 10px; display: block; filter: drop-shadow(0 0 5px rgba(233,211,163,0.8)); }
 
         .gift-title { font-family: var(--font-script); font-size: 3.9rem; line-height: 1.1; }
         .gift-text { font-size: 1.15rem; line-height: 1.8; font-style: italic; margin-top: 10px; }
@@ -546,6 +549,11 @@
                             <span class="swatch" style="background:#B22A2A;"></span>
                         </div>
                         <p class="reserved-note">Cualquier tono de azul, beige, blanco, dorado y rojo.</p>
+
+                        <div class="comfort-note">
+                            <i class="fa-solid fa-shoe-prints"></i>
+                            <p class="reserved-note" style="margin-top: 0;">Si lo deseas, puedes llevar tenis aparte o algo cómodo para disfrutar mejor de la fiesta.</p>
+                        </div>
                     </div>
 
                     <img src="assets/5.jpg" alt="Carolina y Christian" class="inline-photo zoom-in tilt-r" style="margin-top: 55px;">
@@ -597,11 +605,11 @@
                         </div>
                     </div>
 
-                    <!-- Gracias + 1.jpg -->
+                    <!-- Gracias + 6.jpg -->
                     <div class="dark-block fade-in" style="margin-top: 70px;">
                         <h3 class="shine-light" style="font-family: var(--font-script); font-size: 5.2rem; margin-bottom: 15px;">¡Gracias!</h3>
                         <p style="font-family: var(--font-title); font-style: italic; font-size: 1.4rem; margin-bottom: 30px; line-height: 1.6;">No podemos esperar para celebrar este gran día con ustedes.</p>
-                        <img src="assets/1.jpg" alt="Carolina y Christian" class="dark-block-img float-subtle">
+                        <img src="assets/6.jpg" alt="Carolina y Christian" class="dark-block-img float-subtle">
                     </div>
                 </div>
 
